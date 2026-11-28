@@ -115,7 +115,7 @@ const proyectData = [
     URL: "https://bookmanager-hfzex45u0-alejandro-lopezs-projects-a5654a47.vercel.app/",
   },
   {
-    image: "./assets/Images/GestorTurnos.png",
+    image: "./assets/Images/GestorTurnos.PNG",
     title: "Appointment manager",
     description: "A full-stack web application designed to streamline appointment scheduling and management. It provides a responsive user experience with secure user authentication, appointment creation and management, and efficient data persistence through a structured backend architecture.",
     technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express" ],
@@ -123,7 +123,7 @@ const proyectData = [
     URL: "https://pm3-gestor-turnos.vercel.app/",
   },
   {
-    image: "./assets/Images/GlobalIndtech.png",
+    image: "./assets/Images/GlobalIndtech.PNG",
     title: "Web page",
     description: "Designed and developed a professional static website for a company that previously lacked an online presence. The project focused on creating a modern, responsive, and user-friendly digital platform to showcase the company's services, improve brand visibility, and provide a clear communication channel for potential clients. The implementation emphasized clean structure, visual consistency, and an optimized user experience across different devices.",
     technologies:["CSS", "HTML" ],
@@ -131,7 +131,7 @@ const proyectData = [
     URL: "https://alejolopezar.github.io/GLOBAL-INDTECH/index.html",
   },
   {
-    image: "./assets/Images/Portafolio1.png",
+    image: "./assets/Images/Portafolio1.PNG",
     title: "University Portfolio",
     description: "Designed and developed a personal academic portfolio as part of a Mobile Web Programming course. The project focused on presenting professional and academic information through a clean, responsive interface, following a structured design process and emphasizing usability, visual consistency, and an intuitive user experience.",
     technologies:[ "HTML", "CSS", "Figma", "JavaScript" ],
@@ -139,7 +139,7 @@ const proyectData = [
     URL: "https://alejolopezar.github.io/programacion_web_movil/paginas/hojadevida.html",
   },
   {
-    image: "./assets/Images/MovieHub.png",
+    image: "./assets/Images/MovieHub.PNG",
     title: "Movie Hub",
     description: "A full-stack web application that combines an interactive movie management platform with informative content about the history of cinema. The system enables users to create, edit, delete, and browse movie entries with detailed information such as descriptions, genres, ratings, and images, while seamlessly integrating a responsive user interface, a RESTful backend, and persistent data storage. Built with a scalable client-server architecture, the project demonstrates end-to-end development, emphasizing clean code, modular design, efficient data management, and a smooth user experience.",
     technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express", "Vercel" ],
@@ -147,7 +147,7 @@ const proyectData = [
     URL: "https://movie-hub-olive-nine.vercel.app/",
   },
   {
-    image: "./assets/Images/CreadorTarjetas.png",
+    image: "./assets/Images/CreadorTarjetas.PNG",
     title: "Card creator",
     description: "A modern and responsive web application that allows users to create and customize professional technology cards by adding images, titles, and detailed descriptions. Designed with a clean and intuitive interface, it provides an organized and visually appealing way to showcase technologies, tools, and innovations.",
     technologies:["JavaScript", "CSS", "HTML" ],
