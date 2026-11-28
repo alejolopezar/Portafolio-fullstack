@@ -51,6 +51,19 @@ function createProyect(proyect){
     div_content.appendChild(div_links);
     article.appendChild(div_img);
     article.appendChild(div_content);
+
+    article.style.cursor = "pointer";
+
+article.addEventListener("click", (event) => {
+    // Evitar interferir con el enlace interno
+    if (event.target.closest("a")) {
+        return;
+    }
+
+    if (URL) {
+        window.open(URL, "_blank", "noopener,noreferrer");
+    }
+});
     
     //Retorna <article> finalizado con todos los elementos correspondientes dentro
     return article;

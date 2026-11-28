@@ -25,12 +25,14 @@ function createCertificate (certificate){
     //crear un <div> que sera la tarjeta donde incluiremos todo los demas elementos
     const div_img = document.createElement("div");
     const div_content = document.createElement("div");
+    const div_links = document.createElement("div");
     const article = document.createElement("article");
 
     //se agregan las classes para los estilos de las tarjetas
 
     div_img.classList.add("certification-icon");
     div_content.classList.add("card-content");
+    div_links.classList.add("card-links");
     article.classList.add("certification-card");
 
     //"Appendear" al nuevo <div> los elementos creados
@@ -39,9 +41,23 @@ function createCertificate (certificate){
     div_content.appendChild(p_description);
     div_content.appendChild(p_entity);
     div_content.appendChild(p_date);
-    div_content.appendChild(a_url);
+    div_links.appendChild(a_url);
+    div_content.appendChild(div_links);
     article.appendChild(div_img);
     article.appendChild(div_content);
+
+    article.style.cursor = "pointer";
+
+article.addEventListener("click", (event) => {
+    // Evitar interferir con el enlace interno
+    if (event.target.closest("a")) {
+        return;
+    }
+
+    if (URL) {
+        window.open(URL, "_blank", "noopener,noreferrer");
+    }
+});
     
     //Retorna <article> finalizado con todos los elementos correspondientes dentro
     return article;
