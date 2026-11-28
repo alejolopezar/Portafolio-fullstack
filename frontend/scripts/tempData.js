@@ -107,7 +107,7 @@ const proyectData = [
     URL: "https://boletoclick-front.vercel.app/",
   },
   {
-    image: "./assets/Images/BookManager.png",
+    image: "./assets/Images/BookManager.PNG",
     title: "Book Manager",
     description: "A full-stack book management application featuring a RESTful API and a responsive web interface. The platform enables authenticated users to create, update, delete, and search books, with secure access control and persistent data management through a MongoDB database. The project demonstrates end-to-end development, from backend architecture and API design to frontend integration and deployment-ready configuration.",
     technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express", "Vercel" ],
