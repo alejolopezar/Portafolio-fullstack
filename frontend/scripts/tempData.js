@@ -99,12 +99,12 @@ const proyectData = [
     URL: "https://m4-f-25b-sepia.vercel.app/",
   },
   {
-    image: "./assets/Images/GestorTurnos.png",
-    title: "Appointment manager",
-    description: "A full-stack web application designed to streamline appointment scheduling and management. It provides a responsive user experience with secure user authentication, appointment creation and management, and efficient data persistence through a structured backend architecture.",
-    technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express" ],
-    github: "https://github.com/alejolopezar/PM3-Gestor-turnos",
-    URL: "https://pm3-gestor-turnos.vercel.app/",
+    image: "./assets/Images/BoletoClick.jpeg",
+    title: "BoletoClick",
+    description: "Boleto Click is a full-stack event ticketing platform that enables event organizers to create, manage, and sell tickets, while allowing attendees to discover events and purchase tickets directly through the application. The platform integrates secure payment gateways, email-based authentication, and Google Maps geolocation APIs to provide a seamless and reliable user experience. Built using Next.js, React, TypeScript, Node.js, HTML, and CSS, with Swagger for API documentation, Boleto Click delivers a scalable solution for end-to-end event ticketing management.",
+    technologies:["JavaScript", "CSS", "HTML", "React", "Typescript", "NextJS" ],
+    github: "https://github.com/henrypf2026",
+    URL: "https://boletoclick-front.vercel.app/",
   },
   {
     image: "./assets/Images/BookManager.png",
@@ -113,6 +113,14 @@ const proyectData = [
     technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express", "Vercel" ],
     github: "https://github.com/alejolopezar/book_manager",
     URL: "https://bookmanager-hfzex45u0-alejandro-lopezs-projects-a5654a47.vercel.app/",
+  },
+  {
+    image: "./assets/Images/GestorTurnos.png",
+    title: "Appointment manager",
+    description: "A full-stack web application designed to streamline appointment scheduling and management. It provides a responsive user experience with secure user authentication, appointment creation and management, and efficient data persistence through a structured backend architecture.",
+    technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express" ],
+    github: "https://github.com/alejolopezar/PM3-Gestor-turnos",
+    URL: "https://pm3-gestor-turnos.vercel.app/",
   },
   {
     image: "./assets/Images/GlobalIndtech.png",
@@ -145,14 +153,6 @@ const proyectData = [
     technologies:["JavaScript", "CSS", "HTML" ],
     github: "https://github.com/alejolopezar/Creador-de-tarjetas",
     URL: "https://alejolopezar.github.io/Creador-de-tarjetas/",
-  },
-  {
-    image: "./assets/Images/BoletoClick.jpeg",
-    title: "BoletoClick",
-    description: "Boleto Click is a full-stack event ticketing platform that enables event organizers to create, manage, and sell tickets, while allowing attendees to discover events and purchase tickets directly through the application. The platform integrates secure payment gateways, email-based authentication, and Google Maps geolocation APIs to provide a seamless and reliable user experience. Built using Next.js, React, TypeScript, Node.js, HTML, and CSS, with Swagger for API documentation, Boleto Click delivers a scalable solution for end-to-end event ticketing management.",
-    technologies:["JavaScript", "CSS", "HTML", "React", "Typescript", "NextJS" ],
-    github: "https://github.com/henrypf2026",
-    URL: "https://boletoclick-front.vercel.app/",
   },
 ];
 
