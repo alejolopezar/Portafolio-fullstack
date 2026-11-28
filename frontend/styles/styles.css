@@ -13,22 +13,21 @@ VARIABLES
 ========================================= */
 
 :root {
+    --background-primary: #0f172a;
+    --background-secondary: #111827;
+    --background-card: #1e293b;
 
---background-primary: #0f172a;
---background-secondary: #111827;
---background-card: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
 
---text-primary: #f8fafc;
---text-secondary: #94a3b8;
---text-muted: #64748b;
+    --accent-primary: #38bdf8;
+    --accent-secondary: #818cf8;
 
---accent-primary: #38bdf8;
---accent-secondary: #818cf8;
+    --border-color: #334155;
 
---border-color: #334155;
-
---max-width: 1200px;
-
+    /* Layout */
+    --max-width: 1400px;
 }
 
 /* =========================================
@@ -981,7 +980,7 @@ RESPONSIVE DESIGN
 }
 /* DESKTOP */
 .profile-frame {
-    width: min(100%, 320px);
+    width: min(100%, 360px);
     aspect-ratio: 4 / 4.5;
 }
 
@@ -1569,4 +1568,83 @@ RESPONSIVE DESIGN
 #form-status {
     font-size: 0.9rem;
     line-height: 1.5;
+}
+/* =========================================
+   DESKTOP LAYOUT IMPROVEMENTS
+========================================= */
+
+@media (min-width: 1200px) {
+
+    .navbar {
+        max-width: var(--max-width);
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+
+    .hero-section {
+        max-width: var(--max-width);
+        padding: 8rem 2.5rem 6rem;
+    }
+
+    .portfolio-section {
+        max-width: var(--max-width);
+        padding: 0 2.5rem 7rem;
+    }
+
+    .about-main,
+    .contact-main {
+        max-width: var(--max-width);
+        padding: 5rem 2.5rem 6rem;
+    }
+
+    .cards-container {
+        gap: 2.25rem;
+    }
+
+    .card-content {
+        padding: 2rem;
+    }
+
+    .about-content,
+    .contact-content {
+        gap: 2.5rem;
+    }
+
+}
+
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1500px) {
+
+    .hero-section h1 {
+        font-size: clamp(4rem, 5vw, 5.5rem);
+    }
+
+    .hero-description {
+        font-size: 1.2rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.2rem;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE SAFETY
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero-section,
+    .portfolio-section,
+    .about-main,
+    .contact-main {
+        width: 100%;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
 }
