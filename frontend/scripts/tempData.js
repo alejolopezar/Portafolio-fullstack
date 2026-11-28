@@ -13,7 +13,7 @@ const certificateData = [
     description: "Awarded the Aptis General International Certificate by the British Council, demonstrating C1-level English proficiency. The assessment evaluated all four language skills: Speaking, Reading, Listening, and Writing, recognizing advanced English communication abilities in professional and academic contexts.",
     entity: "British Council",
     date: "12/12/2022",
-    URL: "https://www.linkedin.com/in/javier-alejandro-l%C3%B3pez-arcila-b6b31b250/overlay/Certifications/345079482/treasury/?profileId=ACoAAD37xcMBn3s-w3jpnBghXX3Pyiapl6ggidA",
+    URL: "./assets/documents/RESULTADOS APTIS GENERAL DICIEMBRE 12 - JAVIER ALEJANDRO LOPEZ ARCILA.pdf",
   },
   {
     image: "./assets/Images/EF.PNG",
