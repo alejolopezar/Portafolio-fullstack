@@ -139,7 +139,7 @@ const proyectData = [
     URL: "https://alejolopezar.github.io/programacion_web_movil/paginas/hojadevida.html",
   },
   {
-    image: "./assets/Images/MovieHub.PNG",
+    image: "./assets/Images/Moviehub.PNG",
     title: "Movie Hub",
     description: "A full-stack web application that combines an interactive movie management platform with informative content about the history of cinema. The system enables users to create, edit, delete, and browse movie entries with detailed information such as descriptions, genres, ratings, and images, while seamlessly integrating a responsive user interface, a RESTful backend, and persistent data storage. Built with a scalable client-server architecture, the project demonstrates end-to-end development, emphasizing clean code, modular design, efficient data management, and a smooth user experience.",
     technologies:["JavaScript", "CSS", "HTML", "Node", "Axios", "MongoDB", "Express", "Vercel" ],
